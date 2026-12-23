@@ -1,6 +1,8 @@
 # Hi, I'm Wonsun Lee 👋
 
-High school developer at **Manila Hankuk Academy** (Antipolo, Philippines) — I build software that solves real problems in my community, then keep it running.
+![Wonsun Lee — Self Introduction](./assets/github-intro.gif)
+
+Incoming Computer Science & Engineering student at **Sungkyunkwan University (SKKU)** (Manila Hankuk Academy alumnus, Antipolo) — I build software that solves real problems in my community, then keep it running.
 
 Growing up in an overseas Korean community, I kept seeing the same pattern: small communities have real problems, but nobody builds for them. So I do. My main interest is **making AI reliable enough to trust** — grounding assistants in verified data instead of letting them guess.
 
@@ -20,8 +22,8 @@ Growing up in an overseas Korean community, I kept seeing the same pattern: smal
 
 ## 📚 How I learn
 
-CS50, FreeCodeCamp, and books — *The Pragmatic Programmer* changed how I plan projects (tracer bullets first). I mentor junior students in our coding club, where my one rule is: **understand the principle before you let AI write it for you.**
+CS50, FreeCodeCamp, and books — *The Pragmatic Programmer* changed how I plan projects (tracer bullets first). I mentored junior students in my high school coding club, where my one rule is: **understand the principle before you let AI write it for you.**
 
 ## 🎯 Now
 
-Preparing to study Computer Science in university, with a focus on AI reliability (retrieval-augmented generation) and human-AI collaboration — on stage and off.
+Starting **Computer Science & Engineering at Sungkyunkwan University (SKKU)**, continuing my focus on AI reliability (retrieval-augmented generation) and human-AI collaboration — on stage and off.
